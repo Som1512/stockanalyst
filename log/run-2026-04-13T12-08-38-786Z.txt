@@ -1,0 +1,87 @@
+--- Log started at 2026-04-13T12:08:38.786730+00:00 ---
+
+[2026-04-13T12:08:38.786730+00:00] [Main] Application started.
+[2026-04-13T12:08:38.786730+00:00] [Main] Analyzing portfolio: RELIANCE, TCS, NAZARA
+[2026-04-13T12:08:38.804958+00:00] [Researcher] Starting for tickers: RELIANCE, TCS, NAZARA
+[2026-04-13T12:08:38.805487+00:00] [SectorAgent] Starting to identify sectors for: RELIANCE, TCS, NAZARA
+[2026-04-13T12:08:39.542998+00:00] [Researcher] Fetched news for RELIANCE: Date: Recent
+Score: 0.9992084
+Source: Reliance - News, Mergers and Acquisitions, Partnerships and Lo...
+[2026-04-13T12:08:40.306416+00:00] [Researcher] Fetched news for TCS: Date: Recent
+Score: 0.9993175
+Source: tcs leadership changes: Latest News & Videos, Photos about tcs...
+[2026-04-13T12:08:41.024182+00:00] [Researcher] Fetched news for NAZARA: Date: Recent
+Score: 0.9989837
+Source: Unisys Rides on Deal Wins, Announces New Service Contracts
+Con...
+[2026-04-13T12:08:41.024182+00:00] [Researcher] Finished. Found news for 3 tickers.
+[2026-04-13T12:09:33.101078+00:00] [SectorAgent] Identified sector for RELIANCE: Energy
+[2026-04-13T12:09:34.631240+00:00] [SectorAgent] Identified sector for TCS: Information Technology
+[2026-04-13T12:09:38.132811+00:00] [SectorAgent] Sector identification failed for NAZARA: 1 validation error for SectorSchema
+  Input should be a valid dictionary or instance of SectorSchema [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/model_type
+[2026-04-13T12:09:38.132811+00:00] [SectorAgent] Finished. Identified sectors for 2 tickers.
+[2026-04-13T12:09:38.133873+00:00] [Analyst] Starting. Processing 3 news items.
+[2026-04-13T12:09:38.133873+00:00] [RegulatoryBodyAgent] Starting to identify regulatory bodies for sectors.
+[2026-04-13T12:10:42.001966+00:00] [Analyst] Validated sentiment for RELIANCE: Bullish
+[2026-04-13T12:10:47.049611+00:00] [RegulatoryBodyAgent] Identified bodies for NTPC: Power Ministry of India, Oil and Gas Commission (OGC), Petroleum and Natural Gas Regulatory Board (PNGRB), State Electricity Regulatory Commissions (SERCs), Central Electricity Authority (CEA)
+[2026-04-13T12:12:42.088459+00:00] [Analyst] Validated sentiment for TCS: Bearish
+[2026-04-13T12:12:47.449816+00:00] [RegulatoryBodyAgent] Identified bodies for Naukri: Ministry of Electronics and Information Technology (MeitY), Department of Telecommunications (DoT), Competition Commission of India (CCI), Information Commissioner of India, National Payments Corporation of India (NPCI)
+[2026-04-13T12:12:47.450405+00:00] [RegulatoryBodyAgent] Finished. Identified regulatory bodies for 2 tickers.
+[2026-04-13T12:14:24.314907+00:00] [Analyst] Validated sentiment for NAZARA: Bullish
+[2026-04-13T12:14:24.314907+00:00] [Analyst] Finished. Generated 3 sentiment reports.
+[2026-04-13T12:14:24.315945+00:00] [RegulationAgent] Starting for tickers: NTPC, Naukri
+[2026-04-13T12:14:25.885949+00:00] [RegulationAgent] Fetched regulatory news for NTPC: Date: Recent
+Score: 0.9998776
+Source: the Petroleum & Natural Gas Regulatory Board (PNGRB)
+Content: ...
+[2026-04-13T12:14:28.587842+00:00] [RegulationAgent] Fetched regulatory news for Naukri: Date: Recent
+Score: 0.9992446
+Source: National payments corporation of india npci  - Latest national...
+[2026-04-13T12:14:28.587842+00:00] [RegulationAgent] Finished. Found regulatory news for 2 tickers.
+[2026-04-13T12:14:28.589853+00:00] [Analyst] Starting. Processing 3 news items.
+[2026-04-13T12:15:26.774009+00:00] [Analyst] Validated sentiment for RELIANCE: Bullish
+[2026-04-13T12:16:18.911003+00:00] [Analyst] Validated sentiment for TCS: Bearish
+[2026-04-13T12:17:08.840033+00:00] [Analyst] Validated sentiment for NAZARA: Bullish
+[2026-04-13T12:17:08.840862+00:00] [Analyst] Finished. Generated 3 sentiment reports.
+[2026-04-13T12:17:08.842868+00:00] [Main] DAILY SENTIMENT ANALYSIS completed.
+[2026-04-13T12:17:08.842868+00:00] [Main] Final Report:
+[
+  {
+    "ticker": "RELIANCE",
+    "sentiment": "Bullish",
+    "score": 0.98909,
+    "reasoning": "Financial Analysis: Latest Open Price: 323.21 Latest Close Price: 322.20 Highest Close Price: 358.92 Lowest Close Price: 257.73 Average Close Price (2 years): 290.30 Standard Deviation of Close Price: 18.26 Volume Traded (2 years): 186893900 Total Return (2 years): 0.58% Annualized Return (2 years): 0.29% CAGR (2 years): 0.29% Sharpe Ratio (2 years): 0.02 Max Drawdown (2 years): 0.00%"
+  },
+  {
+    "ticker": "TCS",
+    "sentiment": "Bearish",
+    "score": 0.4603137,
+    "reasoning": "Recent news about layoffs and restructuring in the company may indicate a bearish sentiment."
+  },
+  {
+    "ticker": "NAZARA",
+    "sentiment": "Bullish",
+    "score": 0.9984022,
+    "reasoning": "Recent positive news about the company's growth and acquisition plans, including a $108 million funding round and the acquisition of Fusebox Games."
+  },
+  {
+    "ticker": "RELIANCE",
+    "sentiment": "Bullish",
+    "score": 0.98909,
+    "reasoning": "Recent news about partnerships and mergers with Disney, supply of green ammonia to Korea's Samsung C&T, and a record high in Asia's 20 richest families' combined wealth"
+  },
+  {
+    "ticker": "TCS",
+    "sentiment": "Bearish",
+    "score": 0.4603137,
+    "reasoning": "Recent news about layoffs and restructuring in the company may indicate a bearish sentiment."
+  },
+  {
+    "ticker": "NAZARA",
+    "sentiment": "Bullish",
+    "score": 0.9984022,
+    "reasoning": "Recent positive news about the company's growth and acquisition plans, including a $108 million funding round and the acquisition of Fusebox Games."
+  }
+]
+[2026-04-13T12:17:08.843865+00:00] [Main] Application finished.
