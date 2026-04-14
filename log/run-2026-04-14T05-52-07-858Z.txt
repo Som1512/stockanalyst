@@ -1,0 +1,59 @@
+--- Log started at 2026-04-14T05:52:07.858797+00:00 ---
+
+[2026-04-14T05:52:07.858797+00:00] [Main] Application started.
+[2026-04-14T05:52:07.858797+00:00] [Main] Analyzing portfolio: RELIANCE, TCS, NAZARA
+[2026-04-14T05:52:07.862491+00:00] [Researcher] Starting for tickers: RELIANCE, TCS, NAZARA
+[2026-04-14T05:52:07.862491+00:00] [SectorAgent] Starting to identify sectors for: RELIANCE, TCS, NAZARA
+[2026-04-14T05:52:08.709001+00:00] [Researcher] Fetched news for RELIANCE: ...
+[2026-04-14T05:52:09.494036+00:00] [Researcher] Fetched news for TCS: ...
+[2026-04-14T05:52:10.350747+00:00] [Researcher] Fetched news for NAZARA: ...
+[2026-04-14T05:52:10.350747+00:00] [Researcher] Finished. Found news for 3 tickers.
+[2026-04-14T05:52:19.636236+00:00] [SectorAgent] Identified sector for RELIANCE: Finance
+[2026-04-14T05:52:21.822899+00:00] [SectorAgent] Identified sector for TCS: Information Technology
+[2026-04-14T05:52:29.708322+00:00] [SectorAgent] Sector identification failed for NAZARA: 1 validation error for SectorSchema
+  Input should be a valid dictionary or instance of SectorSchema [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/model_type
+[2026-04-14T05:52:29.711614+00:00] [SectorAgent] Finished. Identified sectors for 2 tickers.
+[2026-04-14T05:52:29.711614+00:00] [Analyst] Starting. Processing 3 news items.
+[2026-04-14T05:52:29.711614+00:00] [RegulatoryBodyAgent] Starting to identify regulatory bodies for sectors.
+[2026-04-14T05:52:32.702922+00:00] [Analyst] Validated sentiment for RELIANCE: Bullish
+[2026-04-14T05:52:33.518192+00:00] [RegulatoryBodyAgent] Regulatory body identification failed for RELIANCE: 1 validation error for RegulatoryBodySchema
+  Input should be a valid dictionary or instance of RegulatoryBodySchema [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/model_type
+[2026-04-14T05:52:35.790572+00:00] [Analyst] Validated sentiment for TCS: Bullish
+[2026-04-14T05:52:36.687660+00:00] [RegulatoryBodyAgent] Regulatory body identification failed for TCS: 1 validation error for RegulatoryBodySchema
+  Input should be a valid dictionary or instance of RegulatoryBodySchema [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/model_type
+[2026-04-14T05:52:36.687660+00:00] [RegulatoryBodyAgent] Finished. Identified regulatory bodies for 0 tickers.
+[2026-04-14T05:52:45.314438+00:00] [Analyst] Validated sentiment for NAZARA: Bullish
+[2026-04-14T05:52:45.315159+00:00] [Analyst] Finished. Generated 3 sentiment reports.
+[2026-04-14T05:52:45.315159+00:00] [RegulationAgent] Starting for tickers: 
+[2026-04-14T05:52:45.315159+00:00] [RegulationAgent] Finished. Found regulatory news for 0 tickers.
+[2026-04-14T05:52:45.315159+00:00] [Analyst] Starting. Processing 3 news items.
+[2026-04-14T05:52:48.171012+00:00] [Analyst] Validated sentiment for RELIANCE: Bullish
+[2026-04-14T05:52:50.773461+00:00] [Analyst] Validated sentiment for TCS: Bullish
+[2026-04-14T05:52:57.611596+00:00] [Analyst] Validated sentiment for NAZARA: Bullish
+[2026-04-14T05:52:57.611596+00:00] [Analyst] Finished. Generated 3 sentiment reports.
+[2026-04-14T05:52:57.611596+00:00] [Main] DAILY SENTIMENT ANALYSIS completed.
+[2026-04-14T05:52:57.611596+00:00] [Main] Final Report:
+[
+  {
+    "ticker": "RELIANCE",
+    "sentiment": "Bullish",
+    "score": 80.0,
+    "reasoning": "The company has been performing well in the finance sector, with a strong track record of growth and profitability."
+  },
+  {
+    "ticker": "TCS",
+    "sentiment": "Bullish",
+    "score": 80.0,
+    "reasoning": "Strong positive sentiment driven by the company's strong financials and growth prospects in the IT sector."
+  },
+  {
+    "ticker": "NAZARA",
+    "sentiment": "Bullish",
+    "score": 80.0,
+    "reasoning": "The company has been experiencing steady growth in sales, and its brand value is increasing. Additionally, the rise of e-commerce and online shopping has created a favorable environment for retailers like NAZARA."
+  }
+]
+[2026-04-14T05:52:57.611596+00:00] [Main] Application finished.

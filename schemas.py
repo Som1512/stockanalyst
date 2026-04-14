@@ -28,4 +28,4 @@ class GraphState(BaseModel):
     sector_data: list[SectorSchema] = []
     regulatory_bodies_data: list[RegulatoryBodySchema] = []
     log_file_path: str = ""
-    final_report: Annotated[list[SentimentSchema], lambda x, y: x + y if y else x] = []
+    final_report: Annotated[list[SentimentSchema], lambda x, y: list({r.ticker: r for r in (x + y)}.values()) if y else x] = []
